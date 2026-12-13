@@ -1,0 +1,147 @@
+.demo {
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+  min-height: 460px;
+  padding: 5%;
+  box-sizing: border-box;
+  container-type: inline-size;
+}
+.demo * {
+  box-sizing: border-box;
+}
+.demo header,
+.demo footer,
+.demo button,
+.demo form,
+.metrics {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.demo header {
+  font-size: 22px;
+  font-weight: 700;
+  border-bottom: 1px solid #8884;
+  padding-bottom: 16px;
+}
+.demo small {
+  font: 14px Arial;
+  opacity: 0.7;
+}
+.demo button,
+.demo input,
+.demo select {
+  cursor: pointer;
+  border: 1px solid #8885;
+  border-radius: 9px;
+  color: inherit;
+  background: transparent;
+  padding: 8px 13px;
+  font: 14px Arial;
+}
+.demo button:hover {
+  opacity: 0.75;
+}
+.demo input {
+  width: 0;
+  flex: 1;
+  cursor: text;
+}
+.demo form,
+.metrics {
+  margin: 22px 0;
+}
+.demo header button,
+.metrics select,
+.relay footer button:last-child {
+  margin-left: auto;
+}
+.demo footer span {
+  margin-right: auto;
+}
+.demo footer {
+  padding: 8px 0;
+}
+.demo h3 {
+  font-size: 18px;
+  margin: 20px 0 6px;
+}
+.forma {
+  background: #f9f6ee;
+  color: #262420;
+  font-family: Georgia;
+}
+.forma header {
+  font: bold 30px Georgia;
+  letter-spacing: -2px;
+}
+.forma h3 {
+  font: normal 42px Georgia;
+  letter-spacing: -2px;
+  margin: 30px 0 20px;
+}
+.prints,
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4%;
+}
+.prints svg {
+  width: 100%;
+  display: block;
+  box-shadow: 2px 4px 10px #0002;
+  margin-bottom: 16px;
+}
+.prints button,
+.forma > button {
+  margin-top: 10px;
+}
+.forma header button,
+.forma > button {
+  border-radius: 30px;
+  background: #272521;
+  color: white;
+}
+@container (max-width:470px) {
+  .lanes {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .prints {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics {
+    gap: 4%;
+  }
+  .demo button,
+  .demo select {
+    padding: 8px;
+  }
+  .demo small {
+    font-size: 12px;
+  }
+  .demo form {
+    gap: 4px;
+  }
+}
+
+body {
+  background: #bfb4a2;
+  margin: 0;
+  padding: 5vw 2vw;
+  font: 16px Arial;
+}
+main {
+  max-width: 860px;
+  margin: auto;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px #0002;
+}
+p {
+  padding: 12px;
+  margin: 0;
+  text-align: center;
+}
