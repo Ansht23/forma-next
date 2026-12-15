@@ -147,6 +147,8 @@ p {
 }
 
 main > [role="status"] {
+  background: #f9f6ee;
+  color: #262420;
   min-height: 24px;
   font: 14px/24px system-ui;
   text-align: center;
